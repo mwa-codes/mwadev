@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import { supabaseAdmin } from '@/lib/supabase';
 import { sendContactNotification } from '@/lib/email';
 
 // Contact form validation schema
@@ -18,46 +17,14 @@ export async function POST(request: NextRequest) {
         // Validate the form data
         const validatedData = contactSchema.parse(body);
 
-        console.log('Attempting to save to Supabase:', validatedData);
-
-        // Verify service role key is loaded
-        if (!process.env.SUPABASE_SERVICE_ROLE_KEY) {
-            console.error('SUPABASE_SERVICE_ROLE_KEY is not set');
-            return NextResponse.json(
-                { error: 'Server configuration error' },
-                { status: 500 }
-            );
-        }
-
-        // Save to Supabase database using admin client (bypasses RLS)
-        const { data, error } = await supabaseAdmin
-            .from('contacts')
-            .insert([validatedData])
-            .select();
-
-        if (error) {
-            console.error('Supabase error details:', {
-                message: error.message,
-                details: error.details,
-                hint: error.hint,
-                code: error.code
-            });
-            return NextResponse.json(
-                {
-                    error: 'Failed to save contact form. Please try again.',
-                    details: error.message
-                },
-                { status: 500 }
-            );
-        }
-
-        console.log('Contact form saved successfully:', data);
-
         // Send email notification
         const emailResult = await sendContactNotification(validatedData);
         if (emailResult.error) {
-            console.warn('Failed to send email notification:', emailResult.error);
-            // Continue without failing the request - the form data is still saved
+            console.error('Failed to send email notification:', emailResult.error);
+            return NextResponse.json(
+                { error: 'Failed to send your message. Please try again later.' },
+                { status: 500 }
+            );
         }
 
         return NextResponse.json(
