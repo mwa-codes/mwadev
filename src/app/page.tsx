@@ -32,12 +32,13 @@ const personSchema = {
     "https://www.upwork.com/freelancers/~013354bbde519ce501?s=1110580755107926016"
   ],
   "knowsAbout": ["Next.js", "FastAPI", "Supabase", "PostgreSQL", "Vercel", "AI Development", "Full-Stack Development"],
+  "knowsLanguage": ["English", "Urdu"],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
     "email": "m.waqar.ahmed@gmail.com",
     "availableLanguage": ["English", "Urdu"],
-    "areaServed": "Worldwide"
+    "areaServed": ["US", "Worldwide"]
   }
 };
 
@@ -47,7 +48,11 @@ const professionalServiceSchema = {
   "name": "MWA Dev",
   "url": "https://mwadev.me",
   "description": "Remote AI and full-stack development services for startups, founders, and businesses.",
-  "areaServed": "Worldwide",
+  "areaServed": [
+    { "@type": "Country", "name": "United States" },
+    "Worldwide"
+  ],
+  "availableLanguage": ["English", "Urdu"],
   "priceRange": "$$",
   "founder": {
     "@type": "Person",

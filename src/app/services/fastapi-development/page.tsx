@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import ServiceSeo from '@/components/seo/ServiceSeo';
 
 export const metadata: Metadata = {
     title: 'FastAPI Backend Development Services',
@@ -68,6 +69,36 @@ export default function FastapiDevelopmentPage() {
                         Back to services hub
                     </Link>
                 </div>
+
+                <ServiceSeo
+                    slug="fastapi-development"
+                    serviceName="FastAPI Backend Development"
+                    serviceDescription="Secure APIs, business logic, third-party integrations, and scalable Python backend systems built with FastAPI, delivered remotely for US product teams."
+                    serviceType="Backend Development"
+                    breadcrumbLabel="FastAPI Development"
+                    faqs={[
+                        {
+                            question: 'Do you build FastAPI backends for US companies?',
+                            answer: 'Yes. I work remotely with US startups and product teams to build FastAPI backends, and I collaborate in English with async-friendly hours that fit US business time zones.',
+                        },
+                        {
+                            question: 'What can you build with FastAPI?',
+                            answer: 'REST APIs and business logic, third-party and payment integrations, AI backend orchestration, and internal tools or automation services that scale with your product.',
+                        },
+                        {
+                            question: 'Can you take over or extend an existing backend?',
+                            answer: 'Yes. I can audit an existing FastAPI or Python codebase, fix reliability and structure issues, add new endpoints, and improve test coverage before shipping new features.',
+                        },
+                        {
+                            question: 'How do you make sure the backend is secure?',
+                            answer: 'I use input validation, parameterized database access, proper authentication and authorization, and environment-based secrets. Security-sensitive changes are reviewed and tested before release.',
+                        },
+                        {
+                            question: 'How do you price and start backend work?',
+                            answer: 'After a short scoping call I send a written estimate with fixed-scope or weekly options. Most engagements can begin within a few days of agreeing on scope.',
+                        },
+                    ]}
+                />
             </main>
             <Footer />
         </div>

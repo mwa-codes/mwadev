@@ -10,6 +10,9 @@
 - Brand: MWA Dev
 - Focus: Remote contract work for AI and full-stack web products
 - Primary stack: Next.js, TypeScript, FastAPI, Supabase, PostgreSQL
+- Clients: Works remotely with US startups and businesses; communicates in English
+- Availability: Async-first, flexible hours with overlap for US time zones
+- Location model: Fully remote; serves clients in the United States and worldwide
 
 ## Key pages
 - Home: https://mwadev.me/

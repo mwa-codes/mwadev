@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import ServiceSeo from '@/components/seo/ServiceSeo';
 
 export const metadata: Metadata = {
     title: 'Supabase and PostgreSQL Development Services',
@@ -68,6 +69,36 @@ export default function SupabaseDevelopmentPage() {
                         Back to services hub
                     </Link>
                 </div>
+
+                <ServiceSeo
+                    slug="supabase-development"
+                    serviceName="Supabase and PostgreSQL Architecture"
+                    serviceDescription="Authentication, row-level security, data modeling, and scalable Supabase and PostgreSQL backends, delivered remotely for US startups and SaaS teams."
+                    serviceType="Database Architecture"
+                    breadcrumbLabel="Supabase Development"
+                    faqs={[
+                        {
+                            question: 'Do you set up Supabase for US-based SaaS products?',
+                            answer: 'Yes. I work remotely with US founders and teams to design Supabase and PostgreSQL backends, collaborating in English with async-friendly hours that fit US time zones.',
+                        },
+                        {
+                            question: 'What Supabase work do you handle?',
+                            answer: 'Authentication and user roles, row-level security policies, tenant-aware multi-user data models, and database migrations that keep your schema stable as you grow.',
+                        },
+                        {
+                            question: 'Can you secure an existing Supabase project?',
+                            answer: 'Yes. I review existing row-level security policies and access rules, close gaps that could expose data across tenants, and add tests so access control stays correct as the app changes.',
+                        },
+                        {
+                            question: 'Do you work with plain PostgreSQL too, not just Supabase?',
+                            answer: 'Yes. The same data modeling, indexing, and security practices apply to standalone PostgreSQL, whether hosted on Supabase, a cloud provider, or your own infrastructure.',
+                        },
+                        {
+                            question: 'How do we get started?',
+                            answer: 'Reach out through the contact form with a short description of your app. After a scoping call I send a written plan and estimate, and most projects can begin within a few days.',
+                        },
+                    ]}
+                />
             </main>
             <Footer />
         </div>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import ServiceSeo from '@/components/seo/ServiceSeo';
 
 export const metadata: Metadata = {
     title: 'AI Chatbot and Automation Development Services',
@@ -68,6 +69,36 @@ export default function AiDevelopmentPage() {
                         Back to services hub
                     </Link>
                 </div>
+
+                <ServiceSeo
+                    slug="ai-development"
+                    serviceName="AI Chatbot and Automation Development"
+                    serviceDescription="OpenAI-powered chatbots, document workflows, and automation tools that add product value, delivered remotely for US businesses and startups."
+                    serviceType="AI Development"
+                    breadcrumbLabel="AI Development"
+                    faqs={[
+                        {
+                            question: 'Do you build AI features for US companies?',
+                            answer: 'Yes. I work remotely with US startups and businesses to ship AI chatbots and automation, collaborating in English with async-friendly hours that fit US time zones.',
+                        },
+                        {
+                            question: 'What kinds of AI projects do you build?',
+                            answer: 'AI chatbots and assistants, document analysis and RAG pipelines, content and support automation, and OpenAI or other model API integrations inside your product.',
+                        },
+                        {
+                            question: 'Which AI models and tools do you use?',
+                            answer: 'I work with leading model APIs such as OpenAI and Anthropic Claude, plus vector databases and retrieval pipelines, choosing the stack that fits your accuracy, latency, and cost needs.',
+                        },
+                        {
+                            question: 'How do you control AI cost and reliability?',
+                            answer: 'I design prompts and retrieval to minimize token usage, add caching and guardrails, and measure quality so features stay accurate and affordable as usage grows.',
+                        },
+                        {
+                            question: 'How do we start an AI project?',
+                            answer: 'Share your use case through the contact form. After a scoping call I send a written plan and estimate, and most projects can begin within a few days.',
+                        },
+                    ]}
+                />
             </main>
             <Footer />
         </div>
