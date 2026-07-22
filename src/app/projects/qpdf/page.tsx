@@ -6,9 +6,9 @@ import Footer from '@/components/layout/Footer';
 import ProjectCaseStudy from '@/components/sections/ProjectCaseStudy';
 
 export const metadata: Metadata = {
-    title: 'QPDF — AI PDF Chatbot | Next.js, FastAPI, OpenAI',
+    title: 'AI PDF Chatbot — Chat With Any PDF | QPDF Case Study',
     description:
-        'QPDF lets you chat with PDFs using AI. Built with Next.js, FastAPI, PostgreSQL, and OpenAI for embeddings and semantic search.',
+        'QPDF is an AI PDF chatbot that lets you chat with and ask questions about any PDF. Built with Next.js, FastAPI, PostgreSQL, and OpenAI embeddings for semantic search.',
     alternates: { canonical: '/projects/qpdf' },
     openGraph: {
         images: [

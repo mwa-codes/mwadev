@@ -5,8 +5,8 @@ import Footer from '@/components/layout/Footer';
 import ServiceSeo from '@/components/seo/ServiceSeo';
 
 export const metadata: Metadata = {
-    title: 'FastAPI Backend Development Services',
-    description: 'Hire a FastAPI developer for secure APIs, business logic, integration layers, and scalable backend architecture.',
+    title: 'FastAPI Development Services — Hire an Expert FastAPI Developer',
+    description: 'FastAPI development services for secure APIs, business logic, and scalable backends. Hire an experienced FastAPI developer to ship production-ready systems fast.',
     alternates: {
         canonical: '/services/fastapi-development',
     },

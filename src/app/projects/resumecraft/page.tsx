@@ -6,9 +6,9 @@ import { projects } from '@/data/projects';
 import ProjectCaseStudy from '@/components/sections/ProjectCaseStudy';
 
 export const metadata: Metadata = {
-    title: 'ResumeCraft — AI Resume Builder | Next.js, FastAPI, Supabase',
+    title: 'AI Resume Analyzer & Builder — Free Live Demo (No Signup)',
     description:
-        'AI-powered resume builder using Next.js, FastAPI, and Supabase for secure, real-time resume guidance. Deployed on Vercel for global performance.',
+        'Try a free AI resume analyzer that scores your CV, gives instant feedback, and exports results — Guest Mode, no signup. Built with Next.js, FastAPI & OpenAI.',
     alternates: { canonical: '/projects/resumecraft' },
     openGraph: {
         images: [
@@ -28,7 +28,7 @@ const schema = {
     "name": "ResumeCraft",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Web",
-    "description": "An AI-powered resume builder using Next.js, FastAPI, and Supabase for secure storage, enabling tailored, production-ready resumes in minutes.",
+    "description": "An AI-powered resume analyzer and builder using Next.js, FastAPI, and OpenAI to score CVs, give instant feedback, and produce tailored, production-ready resumes in minutes.",
     "url": "https://mwadev.me/projects/resumecraft",
     "author": {
         "@type": "Person",
@@ -50,7 +50,7 @@ export default function Page() {
                     challengeTitle="The challenge"
                     challengeBody="The product needed to guide users through resume analysis and feedback without making the experience feel overwhelming or technical."
                     solutionTitle="The solution"
-                    solutionBody="I combined Next.js, FastAPI, Supabase, and OpenAI integration to create a responsive product flow that supports analysis, storage, and delivery."
+                    solutionBody="I combined Next.js, FastAPI, and OpenAI integration to create a responsive product flow that supports analysis, storage, and delivery."
                     outcomeTitle="What this delivered"
                     outcomeBullets={[
                         'A clear proof point for AI product development',

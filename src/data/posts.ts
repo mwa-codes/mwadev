@@ -10,6 +10,16 @@ export type Post = {
 
 export const posts: Post[] = [
     {
+        slug: 'cursor-vs-github-copilot-vs-claude',
+        title: 'Cursor vs GitHub Copilot vs Claude: Which to Use in 2026',
+        description:
+            'A hands-on comparison of Cursor, GitHub Copilot, and Claude for real coding work in 2026 — reasoning quality, multi-file edits, pricing, privacy, and when to pick each.',
+        publishedAt: '2026-07-22',
+        modifiedAt: '2026-07-22',
+        ogTitle: 'Cursor vs Copilot vs Claude',
+        ogSubtitle: 'AI coding tools compared • 2026',
+    },
+    {
         slug: 'technical-seo-checklist-nextjs-service-sites',
         title: 'Technical SEO Checklist for Next.js Service Websites',
         description:
@@ -51,12 +61,12 @@ export const posts: Post[] = [
     },
     {
         slug: 'ultimate-guide-ai-development-tools',
-        title: 'Ultimate Guide to AI Development Tools in 2025',
+        title: 'Best AI Development Tools in 2026 (Tested & Compared)',
         description:
-            'Build faster with the best AI development tools. Compare IDEs, codegen, testing, and CI/CD automation for real ROI in 2025.',
+            "A developer's hands-on guide to the best AI coding tools in 2026: Copilot, Cursor, Claude, and Tabnine compared for codegen, testing, and CI/CD. Real ROI, no hype.",
         publishedAt: '2025-10-01',
-        modifiedAt: '2025-10-12',
-        ogTitle: 'AI Development Tools in 2025',
-        ogSubtitle: 'AI-powered IDEs • Copilot vs Tabnine • Automation',
+        modifiedAt: '2026-07-22',
+        ogTitle: 'Best AI Development Tools in 2026',
+        ogSubtitle: 'Copilot vs Cursor vs Claude vs Tabnine • Tested',
     },
 ];
