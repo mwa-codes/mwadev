@@ -46,16 +46,17 @@ export default function Page() {
                 <ProjectCaseStudy
                     project={project}
                     eyebrow="Case Study"
-                    intro="QPDF shows how I turn a document-heavy use case into a product people can actually use and understand."
+                    intro="An AI PDF chatbot that lets users ask questions in plain English and get answers grounded in the exact document — built end-to-end: ingestion pipeline, vector search, chat UI, and deploy."
                     challengeTitle="The challenge"
-                    challengeBody="The product had to extract and process PDF content, support semantic matching, and present answers in a simple interface users could trust."
-                    solutionTitle="The solution"
-                    solutionBody="I combined Next.js, FastAPI, PostgreSQL, and OpenAI to build a document question-answering flow that handles both frontend experience and backend retrieval logic."
-                    outcomeTitle="What this delivered"
+                    challengeBody="Users don't want to read a 60-page PDF to find one answer. But naive LLM approaches hallucinate, and dumping the whole PDF into a prompt is expensive and slow. The product needed reliable retrieval, low-latency chat, and answers grounded in the source — not made up."
+                    solutionTitle="The approach"
+                    solutionBody="FastAPI ingestion pipeline chunks PDFs and stores OpenAI embeddings in PostgreSQL for semantic search. On query, the closest chunks are retrieved and passed as context to the model, so answers stay grounded in the actual document. Next.js frontend handles upload, streaming chat, and multi-document sessions."
+                    outcomeTitle="What shipped"
                     outcomeBullets={[
-                        'A strong example of AI chatbot and document workflow development',
-                        'A clear proof page for searchers comparing AI developer options',
-                        'Better internal SEO alignment with the AI development service page',
+                        'Production RAG pipeline: chunking, embeddings, vector search, and grounded generation',
+                        'Sub-second retrieval on typical documents with PostgreSQL as the vector store — no separate infra',
+                        'Streaming chat interface with context-aware follow-ups',
+                        'End-to-end delivery solo: backend, vector search, LLM integration, frontend, and deploy',
                     ]}
                     primaryCtaLabel="Need a document AI product?"
                     primaryCtaHref="/#contact"

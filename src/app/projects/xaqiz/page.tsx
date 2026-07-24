@@ -66,8 +66,9 @@ export default function Page() {
                             </ul>
                         </div>
                         <div className="flex gap-3 mb-8">
-                            {project.github && <Link href={project.github} className="px-4 py-2 bg-gray-900 dark:bg-gray-700 text-white rounded-lg">View Code</Link>}
-                            {project.demo && project.demo !== '#' && <Link href={project.demo} className="px-4 py-2 bg-blue-600 text-white rounded-lg">Live Demo</Link>}
+                            {project.github && project.github !== '#' && <Link href={project.github} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-gray-900 dark:bg-gray-700 text-white rounded-lg">View Code</Link>}
+                            {project.github === '#' && <span className="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded-lg border border-gray-200 dark:border-gray-700">Private repo</span>}
+                            {project.demo && project.demo !== '#' && <Link href={project.demo} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-blue-600 text-white rounded-lg">Live Demo</Link>}
                         </div>
                         {project.screenshots && project.screenshots.length > 0 && (
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

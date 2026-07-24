@@ -71,13 +71,13 @@ export default function Page() {
                             </ul>
                         </div>
                         <div className="mb-8 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg border border-blue-200 dark:border-blue-800">
-                            <h3 className="font-semibold text-gray-900 dark:text-white mb-2">About This Project</h3>
+                            <h3 className="font-semibold text-gray-900 dark:text-white mb-2">The build</h3>
                             <p className="text-gray-700 dark:text-gray-300 text-sm">
-                                AI Kit Tools is a comprehensive suite of free utilities designed for job seekers and developers. Built with Next.js and powered by OpenAI&apos;s API, the platform provides instant, browser-based solutions with no signup required. Every tool runs entirely in your browser, ensuring your data stays private and secure.
+                                Job seekers need cover letters, ATS-optimized resumes, and interview prep — but every tool asks for a signup and a credit card first. AI Kit Tools ships 10+ AI utilities that run instantly in the browser, no account required. Built solo on Next.js 15 with the OpenAI API, deployed as a free, ad-supported product. It&apos;s also my testbed for programmatic SEO and content-driven growth — the same playbook I bring to client projects.
                             </p>
                         </div>
                         <div className="flex gap-3 mb-8">
-                            {project.demo && project.demo !== '#' && <Link href={project.demo} className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Visit Live Demo</Link>}
+                            {project.demo && project.demo !== '#' && <Link href={project.demo} target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Visit Live Demo</Link>}
                         </div>
                         {project.screenshots && project.screenshots.length > 0 && (
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

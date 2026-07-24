@@ -62,10 +62,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const siteUrl = 'https://mwadev.me';
     const now = new Date().toISOString();
 
-    const staticRoutes = ['/', '/blog', '/resume.html', '/Muhammed_Waqar_Ahmed_CV.pdf', '/robots.txt', '/llms.txt'];
+    const staticRoutes = ['/', '/blog', '/services'];
     const blogRoutes = getBlogRoutes();
     const projectRoutes = getProjectRoutes();
-    const serviceRoutes = getServiceRoutes();
+    const serviceRoutes = getServiceRoutes().filter((r) => r !== '/services');
 
     return [
         ...staticRoutes.map((route) => ({
@@ -75,8 +75,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority:
                 route === '/'
                     ? 1.0
-                    : route === '/resume.html' || route === '/Muhammed_Waqar_Ahmed_CV.pdf'
-                      ? 0.7
+                    : route === '/services'
+                      ? 0.9
                       : 0.8,
         })),
         ...blogRoutes.map((route) => ({

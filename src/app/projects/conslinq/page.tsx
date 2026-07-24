@@ -57,16 +57,17 @@ export default function Page() {
                 <ProjectCaseStudy
                     project={project}
                     eyebrow="Case Study"
-                    intro="Conslinq is a tenant-aware case management platform that shows how I build secure, business-focused web apps for complex workflows."
+                    intro="A multi-tenant immigration operations platform where admins, vendors, resellers, team members, and clients all work in one system — without ever seeing each other's data."
                     challengeTitle="The challenge"
-                    challengeBody="The system needed to support multiple roles, data isolation, and secure access to sensitive immigration workflows without sacrificing usability or speed."
-                    solutionTitle="The solution"
-                    solutionBody="I structured the app with Next.js on the frontend, FastAPI for backend logic, and Supabase PostgreSQL for secure, tenant-aware data access."
-                    outcomeTitle="What this delivered"
+                    challengeBody="Immigration firms handle regulated client data, run multi-stage case workflows, and coordinate across vendors and resellers. Each tenant needs full isolation, five distinct roles need different views, and any leak of another tenant's data is a compliance incident — not a bug."
+                    solutionTitle="The approach"
+                    solutionBody="Next.js frontend on Vercel, FastAPI backend on Railway, Supabase PostgreSQL with row-level security tied to JWT claims. Tenant identity is enforced at the database layer, so every query is scoped whether the caller is a UI, API, or admin script. Diagnostics endpoints expose connectivity and auth state without leaking data — critical for shipping and debugging in production."
+                    outcomeTitle="What shipped"
                     outcomeBullets={[
-                        'A clearer product story for users and stakeholders',
-                        'Secure multi-role access patterns with row-level security',
-                        'A strong proof page for people searching for Next.js and FastAPI work',
+                        'Live production platform serving 5 distinct user roles with strict tenant isolation',
+                        'Row-level security policies enforcing tenant boundaries at the database layer, not the app layer',
+                        'Split frontend/backend deploy (Vercel + Railway) — each scales and rolls back independently',
+                        'End-to-end delivery solo: auth, schema, API, UI, and deploy pipeline',
                     ]}
                     primaryCtaLabel="Need a similar multi-tenant product?"
                     primaryCtaHref="/#contact"

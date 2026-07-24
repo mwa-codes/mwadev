@@ -49,24 +49,24 @@ const HeroSection = () => {
                     {/* Main Heading */}
                     <motion.div variants={itemVariants} className="space-y-4">
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 dark:text-white">
-                            I Build AI-Powered Web Apps — Fast
+                            I Ship Production SaaS — Not Prototypes
                         </h1>
                         <p className="text-lg sm:text-xl md:text-2xl text-gray-600 dark:text-gray-300 font-medium max-w-4xl mx-auto px-4">
-                            From multi-tenant auth systems to AI document chatbots — I build<br />
-                            production-ready products for remote clients. Clear scope, 50% deposit,<br />
-                            weekly updates.
+                            Full-stack developer for US startups. 7 live products shipped solo —
+                            multi-tenant SaaS, AI features, and MVPs on Next.js, FastAPI, and Supabase.
+                            Clear scope, weekly demos, code you can hand off.
                         </p>
                     </motion.div>
 
                     <motion.div variants={itemVariants} className="flex flex-wrap gap-3 justify-center px-4">
                         <span className="px-3 py-1 rounded-full text-sm font-medium bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300">
-                            Worldwide Remote Collaboration
+                            US timezone-friendly
                         </span>
                         <span className="px-3 py-1 rounded-full text-sm font-medium bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300">
-                            Typical Response: Within 24 Hours
+                            Replies within 24h
                         </span>
                         <span className="px-3 py-1 rounded-full text-sm font-medium bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300">
-                            Contract and Full-Time Opportunities
+                            Contract or full-time
                         </span>
                     </motion.div>
 
@@ -79,7 +79,7 @@ const HeroSection = () => {
                             </span>
                         </div>
                         <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto px-4">
-                            From API architecture to frontend delivery, I help teams launch faster with clean code, measurable performance, and dependable communication.
+                            From auth and schema design to deploy — I ship end-to-end. You get production code, weekly demos, and a founder who reads Slack.
                         </p>
                     </motion.div>
 

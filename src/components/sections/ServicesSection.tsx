@@ -21,7 +21,7 @@ const ServicesSection = () => {
                 "API Integration with AI Services"
             ],
             technologies: ["OpenAI", "Python", "FastAPI", "Vector Databases", "LangChain"],
-            pricing: "Starting from $1,000",
+            pricing: "From $3,500",
             deliveryTime: "3-8 weeks",
             category: "ai"
         },
@@ -40,7 +40,7 @@ const ServicesSection = () => {
                 "SEO & Analytics Setup"
             ],
             technologies: ["Next.js", "React", "Node.js", "PostgreSQL", "TypeScript"],
-            pricing: "Starting from $500",
+            pricing: "From $2,500",
             deliveryTime: "2-6 weeks",
             category: "development"
         },
@@ -59,7 +59,7 @@ const ServicesSection = () => {
                 "Project Planning & Estimation"
             ],
             technologies: ["Various Technologies", "Best Practices", "Code Standards"],
-            pricing: "$50-100/hour",
+            pricing: "$120/hour",
             deliveryTime: "Flexible",
             category: "consulting"
         },
@@ -78,7 +78,7 @@ const ServicesSection = () => {
                 "24/7 Support Available"
             ],
             technologies: ["Any Technology Stack"],
-            pricing: "$100-1,500/month",
+            pricing: "From $500/month",
             deliveryTime: "Ongoing",
             category: "support"
         },
@@ -97,7 +97,7 @@ const ServicesSection = () => {
                 "Multi-User Access Control"
             ],
             technologies: ["React", "PostgreSQL", "FastAPI", "Tailwind CSS"],
-            pricing: "Starting from $1,000",
+            pricing: "From $5,000",
             deliveryTime: "6-12 weeks",
             category: "enterprise"
         }

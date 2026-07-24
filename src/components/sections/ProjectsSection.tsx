@@ -225,15 +225,27 @@ const ProjectsSection = () => {
 
                                 {/* Actions */}
                                 <div className="flex gap-3">
-                                    <motion.a
-                                        href={project.github}
-                                        whileHover={{ scale: 1.05 }}
-                                        whileTap={{ scale: 0.95 }}
-                                        className="flex items-center px-4 py-2 bg-gray-900 dark:bg-gray-700 text-white rounded-lg hover:bg-gray-800 dark:hover:bg-gray-600 transition-colors"
-                                    >
-                                        <Github size={16} className="mr-2" />
-                                        Code
-                                    </motion.a>
+                                    {project.github === "#" ? (
+                                        <span
+                                            className="flex items-center px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded-lg border border-gray-200 dark:border-gray-700 cursor-default"
+                                            title="Source code is private (client engagement)"
+                                        >
+                                            <Github size={16} className="mr-2" />
+                                            Private repo
+                                        </span>
+                                    ) : (
+                                        <motion.a
+                                            href={project.github}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            whileHover={{ scale: 1.05 }}
+                                            whileTap={{ scale: 0.95 }}
+                                            className="flex items-center px-4 py-2 bg-gray-900 dark:bg-gray-700 text-white rounded-lg hover:bg-gray-800 dark:hover:bg-gray-600 transition-colors"
+                                        >
+                                            <Github size={16} className="mr-2" />
+                                            Code
+                                        </motion.a>
+                                    )}
                                     {project.slug && (
                                         <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                                             <Link
@@ -245,9 +257,11 @@ const ProjectsSection = () => {
                                             </Link>
                                         </motion.div>
                                     )}
-                                    {project.status === "live" && (
+                                    {project.status === "live" && project.demo !== "#" && (
                                         <motion.a
                                             href={project.demo}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
                                             whileHover={{ scale: 1.05 }}
                                             whileTap={{ scale: 0.95 }}
                                             className="flex items-center px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
