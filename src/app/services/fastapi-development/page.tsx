@@ -49,11 +49,11 @@ export default function FastapiDevelopmentPage() {
                 <section className="mt-10 rounded-2xl bg-gradient-to-r from-blue-600 to-purple-600 p-8 text-white">
                     <h2 className="text-2xl font-bold">Relevant proof</h2>
                     <p className="mt-3 text-blue-100">
-                        My work includes FastAPI-backed products like Conslinq and AI-oriented systems.
+                        My work includes FastAPI-backed products like Consulinq and AI-oriented systems.
                     </p>
                     <div className="mt-5 flex flex-wrap gap-3">
                         <Link href="/projects/conslinq" className="rounded-lg bg-white px-4 py-2 font-semibold text-blue-700">
-                            Conslinq case study
+                            Consulinq case study
                         </Link>
                         <Link href="/projects/qpdf" className="rounded-lg border border-white px-4 py-2 font-semibold text-white">
                             QPDF case study

@@ -35,9 +35,9 @@ export default function NextjsDevelopmentPage() {
                         <article className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-800/60 p-6">
                             <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Multi-tenant SaaS platforms</h3>
                             <p className="mt-2 text-gray-600 dark:text-gray-300">
-                                Conslinq — an immigration case management platform with 5 distinct user roles, tenant-scoped data isolation via row-level security, and Next.js frontend deployed to Vercel talking to a FastAPI backend on Railway. Auth, tenancy, and access control done right at the database layer.
+                                Consulinq — an immigration case management platform with 5 distinct user roles, tenant-scoped data isolation via row-level security, and Next.js frontend deployed to Vercel talking to a FastAPI backend on Railway. Auth, tenancy, and access control done right at the database layer.
                             </p>
-                            <Link href="/projects/conslinq" className="mt-3 inline-block text-blue-600 hover:underline text-sm font-semibold">Read the Conslinq case study →</Link>
+                            <Link href="/projects/conslinq" className="mt-3 inline-block text-blue-600 hover:underline text-sm font-semibold">Read the Consulinq case study →</Link>
                         </article>
                         <article className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-800/60 p-6">
                             <h3 className="text-xl font-semibold text-gray-900 dark:text-white">AI-powered products</h3>
@@ -172,7 +172,7 @@ export default function NextjsDevelopmentPage() {
                         },
                         {
                             question: 'How do you handle authentication in Next.js apps?',
-                            answer: 'Supabase Auth for most projects — it gives me JWT tokens I can wire directly into PostgreSQL row-level security policies, so multi-tenancy is enforced at the database layer, not just in application code. NextAuth for simpler identity needs. Both are production-grade patterns I\'ve run in real client work like Conslinq.',
+                            answer: 'Supabase Auth for most projects — it gives me JWT tokens I can wire directly into PostgreSQL row-level security policies, so multi-tenancy is enforced at the database layer, not just in application code. NextAuth for simpler identity needs. Both are production-grade patterns I\'ve run in real client work like Consulinq.',
                         },
                         {
                             question: 'Do you work with US-based startups and founders?',
