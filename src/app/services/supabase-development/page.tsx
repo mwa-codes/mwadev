@@ -32,9 +32,9 @@ export default function SupabaseDevelopmentPage() {
                         <article className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-800/60 p-6">
                             <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Multi-tenant architecture</h3>
                             <p className="mt-2 text-gray-600 dark:text-gray-300">
-                                Conslinq — an immigration case management platform with 5 user roles (admins, vendors, resellers, team members, clients) and strict tenant isolation. Tenant identity flows through JWT claims into row-level security policies, so a query from a client account physically cannot return data from another tenant, even if the app layer has a bug.
+                                Consulinq — an immigration case management platform with 5 user roles (admins, vendors, resellers, team members, clients) and strict tenant isolation. Tenant identity flows through JWT claims into row-level security policies, so a query from a client account physically cannot return data from another tenant, even if the app layer has a bug.
                             </p>
-                            <Link href="/projects/conslinq" className="mt-3 inline-block text-blue-600 hover:underline text-sm font-semibold">Read the Conslinq case study →</Link>
+                            <Link href="/projects/conslinq" className="mt-3 inline-block text-blue-600 hover:underline text-sm font-semibold">Read the Consulinq case study →</Link>
                         </article>
                         <article className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-800/60 p-6">
                             <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Auth systems &amp; user roles</h3>
@@ -126,7 +126,7 @@ export default function SupabaseDevelopmentPage() {
                         },
                         {
                             question: 'Is Supabase suitable for a real production SaaS?',
-                            answer: 'Yes — I run it in production for Conslinq, a live immigration case management platform serving multiple business roles. It gives you managed PostgreSQL, auth, storage, realtime, and edge functions in one platform, so you don\'t stitch together five services on day one. The typical concern I hear is "can it scale?" — the answer is yes, it\'s just PostgreSQL under the hood, and PostgreSQL scales to companies bigger than yours will ever be.',
+                            answer: 'Yes — I run it in production for Consulinq, a live immigration case management platform serving multiple business roles. It gives you managed PostgreSQL, auth, storage, realtime, and edge functions in one platform, so you don\'t stitch together five services on day one. The typical concern I hear is "can it scale?" — the answer is yes, it\'s just PostgreSQL under the hood, and PostgreSQL scales to companies bigger than yours will ever be.',
                         },
                         {
                             question: 'Supabase vs Firebase vs building on plain PostgreSQL?',

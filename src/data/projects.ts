@@ -43,9 +43,9 @@ export const projects: Project[] = [
     {
         id: 'conslinq-case-management-platform',
         slug: 'conslinq',
-        title: 'Conslinq',
+        title: 'Consulinq',
         description:
-            'Conslinq is a live, tenant-aware immigration case management platform built for admins, vendors, resellers, team members, and clients to manage complete case workflows in one secure system.',
+            'Consulinq is a live, tenant-aware immigration case management platform built for admins, vendors, resellers, team members, and clients to manage complete case workflows in one secure system.',
         image: '/images/projects/Conslinq.png',
         tags: ['Next.js', 'FastAPI', 'TypeScript', 'Supabase', 'PostgreSQL', 'Railway', 'Vercel', 'Resend'],
         category: 'web',
@@ -60,7 +60,7 @@ export const projects: Project[] = [
             'Operational diagnostics endpoints for environment and connectivity checks',
         ],
         screenshots: [
-            { src: '/images/projects/Conslinq.png', alt: 'Conslinq login and product overview' },
+            { src: '/images/projects/Conslinq.png', alt: 'Consulinq login and product overview' },
         ],
     },
     {

@@ -6,9 +6,9 @@ import { projects } from '@/data/projects';
 import ProjectCaseStudy from '@/components/sections/ProjectCaseStudy';
 
 export const metadata: Metadata = {
-    title: 'Conslinq — Multi-Tenant Case Management Platform',
+    title: 'Consulinq — Multi-Tenant Case Management Platform',
     description:
-        'Conslinq is a live, tenant-aware immigration case management platform built with Next.js, FastAPI, Supabase PostgreSQL, Railway, and Vercel.',
+        'Consulinq is a live, tenant-aware immigration case management platform built with Next.js, FastAPI, Supabase PostgreSQL, Railway, and Vercel.',
     alternates: { canonical: '/projects/conslinq' },
     openGraph: {
         images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const schema = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Conslinq',
+    name: 'Consulinq',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     description:
